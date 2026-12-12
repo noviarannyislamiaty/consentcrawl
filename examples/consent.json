@@ -1,0 +1,251 @@
+{
+ "run_id": 2,
+ "start_url": "https://docs.orbitnotes.example/docs/",
+ "started_at": "2026-12-11T06:00:01Z",
+ "finished_at": "2026-12-11T06:00:10Z",
+ "purpose": "retrieval-augmented generation (ai-input / ai-use), not training",
+ "robots": {
+  "status": "ok",
+  "content_signal": {
+   "search": "yes",
+   "ai-input": "yes",
+   "ai-train": "no"
+  },
+  "crawl_delay": 1.0,
+  "sitemaps": [
+   "https://docs.orbitnotes.example/sitemap.xml"
+  ]
+ },
+ "stats": {
+  "pages_seen": 12,
+  "indexed": 4,
+  "unchanged": 4,
+  "skipped": 3,
+  "gone": 1,
+  "errors": 0,
+  "chunks_total": 29,
+  "upserts": 7,
+  "deletes": 3,
+  "added": 5,
+  "changed": 2,
+  "chunks_untouched": 22,
+  "embeddings_avoided_pct": 75.9,
+  "consent_withdrawn": 2,
+  "stopped": null,
+  "http_requests": 15,
+  "http_not_modified": 4,
+  "http_retries": 0,
+  "http_bytes": 10595
+ },
+ "pages": [
+  {
+   "url": "https://docs.orbitnotes.example/docs/",
+   "status": "unchanged",
+   "detail": "304 Not Modified",
+   "title": "Orbit Notes documentation",
+   "chunks": 3,
+   "consent": {
+    "decision": "allowed",
+    "basis": "explicit",
+    "reasons": [
+     "robots.txt Content-Signal ai-input=yes"
+    ],
+    "signals": {
+     "robots": "allow",
+     "content-signal": "ai-input=yes"
+    }
+   }
+  },
+  {
+   "url": "https://docs.orbitnotes.example/docs/install/",
+   "status": "indexed",
+   "detail": "4 chunks",
+   "title": "Install Orbit Notes",
+   "chunks": 4,
+   "consent": {
+    "decision": "allowed",
+    "basis": "explicit",
+    "reasons": [
+     "robots.txt Content-Signal ai-input=yes"
+    ],
+    "signals": {
+     "robots": "allow",
+     "content-signal": "ai-input=yes"
+    }
+   }
+  },
+  {
+   "url": "https://docs.orbitnotes.example/docs/sync/",
+   "status": "unchanged",
+   "detail": "304 Not Modified",
+   "title": "Sync and offline mode",
+   "chunks": 4,
+   "consent": {
+    "decision": "allowed",
+    "basis": "explicit",
+    "reasons": [
+     "robots.txt Content-Signal ai-input=yes"
+    ],
+    "signals": {
+     "robots": "allow",
+     "content-signal": "ai-input=yes"
+    }
+   }
+  },
+  {
+   "url": "https://docs.orbitnotes.example/docs/api/authentication/",
+   "status": "unchanged",
+   "detail": "304 Not Modified",
+   "title": "API authentication",
+   "chunks": 4,
+   "consent": {
+    "decision": "allowed",
+    "basis": "explicit",
+    "reasons": [
+     "robots.txt Content-Signal ai-input=yes"
+    ],
+    "signals": {
+     "robots": "allow",
+     "content-signal": "ai-input=yes"
+    }
+   }
+  },
+  {
+   "url": "https://docs.orbitnotes.example/docs/api/notes/",
+   "status": "indexed",
+   "detail": "5 chunks",
+   "title": "Notes API",
+   "chunks": 5,
+   "consent": {
+    "decision": "allowed",
+    "basis": "explicit",
+    "reasons": [
+     "robots.txt Content-Signal ai-input=yes"
+    ],
+    "signals": {
+     "robots": "allow",
+     "content-signal": "ai-input=yes"
+    }
+   }
+  },
+  {
+   "url": "https://docs.orbitnotes.example/docs/api/webhooks/",
+   "status": "indexed",
+   "detail": "3 chunks",
+   "title": "Webhooks",
+   "chunks": 3,
+   "consent": {
+    "decision": "allowed",
+    "basis": "explicit",
+    "reasons": [
+     "robots.txt Content-Signal ai-input=yes"
+    ],
+    "signals": {
+     "robots": "allow",
+     "content-signal": "ai-input=yes"
+    }
+   }
+  },
+  {
+   "url": "https://docs.orbitnotes.example/docs/beta/ai-summaries/",
+   "status": "skipped",
+   "detail": "robots.txt Content-Usage ai-use=n",
+   "title": null,
+   "chunks": 0,
+   "consent": {
+    "decision": "denied",
+    "basis": "refused",
+    "reasons": [
+     "robots.txt Content-Usage ai-use=n"
+    ],
+    "signals": {
+     "robots": "allow",
+     "content-signal": "ai-input=yes",
+     "content-usage": "robots.txt Content-Usage: ai-use=n"
+    }
+   }
+  },
+  {
+   "url": "https://docs.orbitnotes.example/docs/changelog/",
+   "status": "indexed",
+   "detail": "3 chunks",
+   "title": "Changelog",
+   "chunks": 3,
+   "consent": {
+    "decision": "allowed",
+    "basis": "explicit",
+    "reasons": [
+     "robots.txt Content-Signal ai-input=yes"
+    ],
+    "signals": {
+     "robots": "allow",
+     "content-signal": "ai-input=yes"
+    }
+   }
+  },
+  {
+   "url": "https://docs.orbitnotes.example/docs/faq/",
+   "status": "unchanged",
+   "detail": "304 Not Modified",
+   "title": "Frequently asked questions",
+   "chunks": 3,
+   "consent": {
+    "decision": "allowed",
+    "basis": "explicit",
+    "reasons": [
+     "robots.txt Content-Signal ai-input=yes"
+    ],
+    "signals": {
+     "robots": "allow",
+     "content-signal": "ai-input=yes"
+    }
+   }
+  },
+  {
+   "url": "https://docs.orbitnotes.example/docs/partners/",
+   "status": "skipped",
+   "detail": "Content-Usage header ai-use=n",
+   "title": "Partner program",
+   "chunks": 0,
+   "consent": {
+    "decision": "denied",
+    "basis": "refused",
+    "reasons": [
+     "Content-Usage header ai-use=n"
+    ],
+    "signals": {
+     "robots": "allow",
+     "content-signal": "ai-input=yes",
+     "content-usage": "Content-Usage header: ai-use=n"
+    }
+   }
+  },
+  {
+   "url": "https://docs.orbitnotes.example/docs/migrate-v2/",
+   "status": "gone",
+   "detail": "HTTP 404",
+   "title": null,
+   "chunks": 0,
+   "consent": null
+  },
+  {
+   "url": "https://docs.orbitnotes.example/docs/internal-roadmap/",
+   "status": "skipped",
+   "detail": "page opts out with noai",
+   "title": "Internal roadmap",
+   "chunks": 0,
+   "consent": {
+    "decision": "denied",
+    "basis": "refused",
+    "reasons": [
+     "page opts out with noai"
+    ],
+    "signals": {
+     "robots": "allow",
+     "content-signal": "ai-input=yes",
+     "page": "noai,noimageai"
+    }
+   }
+  }
+ ]
+}

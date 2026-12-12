@@ -1,0 +1,8 @@
+# Orbit Notes docs (fictional)
+User-agent: *
+Allow: /
+Disallow: /private/
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Content-Usage: train-ai=n
+
+Sitemap: https://docs.orbitnotes.example/sitemap.xml

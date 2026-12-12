@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Webhooks | Orbit Notes Docs</title>
+<meta name="description" content="Get notified when notes change.">
+<link rel="canonical" href="/docs/api/webhooks/">
+<script>window.analytics = {track: function() {}};</script>
+<style>body { font-family: sans-serif; }</style>
+</head>
+<body>
+<header class="site-header"><a href="/">Orbit Notes</a>
+<nav aria-label="Main"><a href="/docs/">Docs</a> <a href="/docs/install/">Install</a> <a href="/docs/sync/">Sync</a>
+<a href="/docs/api/authentication/">API</a> <a href="/blog/">Blog</a> <a href="/private/admin/">Admin</a></nav></header>
+<aside class="sidebar"><p>On this page</p><ul><li><a href="#events">Events</a></li><li><a href="#retries">Retries</a></li></ul></aside>
+<main>
+<h1 id="webhooks">Webhooks</h1>
+<p>Webhooks send a POST request to your server when a note is created, updated or deleted.</p>
+<h2 id="events">Events</h2>
+<table><tr><th>Event</th><th>When</th></tr><tr><td><code>note.created</code></td><td>A note is created</td></tr><tr><td><code>note.updated</code></td><td>A note is saved with changes</td></tr><tr><td><code>note.deleted</code></td><td>A note is moved to trash</td></tr></table>
+<h2 id="retries">Retries</h2><p>Failed deliveries are retried five times over one hour.</p>
+</main>
+<div class="cookie-banner" aria-hidden="true">We use cookies. <button>OK</button></div>
+<footer>Orbit Notes is a fictional product used for testing. <a href="/docs/faq/">FAQ</a> <a href="/docs/changelog/">Changelog</a></footer>
+</body>
+</html>

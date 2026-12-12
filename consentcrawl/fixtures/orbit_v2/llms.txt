@@ -1,0 +1,11 @@
+# Orbit Notes
+
+> Documentation for Orbit Notes, a fictional local-first note-taking app.
+
+## Docs
+
+- [Orbit Notes documentation](https://docs.orbitnotes.example/docs/)
+- [Install Orbit Notes](https://docs.orbitnotes.example/docs/install/)
+- [Sync and offline mode](https://docs.orbitnotes.example/docs/sync/)
+- [API authentication](https://docs.orbitnotes.example/docs/api/authentication/)
+- [Notes API](https://docs.orbitnotes.example/docs/api/notes/)

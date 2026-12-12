@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Notes API | Orbit Notes Docs</title>
+<meta name="description" content="List, create and update notes over HTTP.">
+<link rel="canonical" href="/docs/api/notes/">
+<script>window.analytics = {track: function() {}};</script>
+<style>body { font-family: sans-serif; }</style>
+</head>
+<body>
+<header class="site-header"><a href="/">Orbit Notes</a>
+<nav aria-label="Main"><a href="/docs/">Docs</a> <a href="/docs/install/">Install</a> <a href="/docs/sync/">Sync</a>
+<a href="/docs/api/authentication/">API</a> <a href="/blog/">Blog</a> <a href="/private/admin/">Admin</a></nav></header>
+<aside class="sidebar"><p>On this page</p><ul><li><a href="#list-notes">List notes</a></li><li><a href="#create-note">Create a note</a></li><li><a href="#rate-limits">Rate limits</a></li></ul></aside>
+<main>
+<h1 id="notes-api">Notes API</h1>
+<p>All endpoints live under <code>https://api.orbitnotes.example/v1</code> and return JSON.</p>
+<h2 id="list-notes">List notes</h2>
+<p><code>GET /notes</code> returns up to 50 notes per page, newest first. Pass <code>cursor</code> to get the next page.</p>
+<h2 id="create-note">Create a note</h2>
+<pre><code class="language-json">POST /notes
+{"title": "Groceries", "body": "- milk\n- coffee", "folder": "home"}</code></pre>
+<h2 id="rate-limits">Rate limits</h2>
+<p>Each token may make 60 requests per minute. Responses include <code>X-RateLimit-Remaining</code>.</p>
+</main>
+<div class="cookie-banner" aria-hidden="true">We use cookies. <button>OK</button></div>
+<footer>Orbit Notes is a fictional product used for testing. <a href="/docs/faq/">FAQ</a> <a href="/docs/changelog/">Changelog</a></footer>
+</body>
+</html>

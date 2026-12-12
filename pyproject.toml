@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "consentcrawl"
+version = "1.0.0"
+description = "Consent-aware, delta-syncing documentation crawler for RAG, with an MCP server"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Noviaranny Islamiaty"}]
+keywords = ["web scraping", "crawler", "rag", "mcp", "llms.txt", "content signals", "aipref", "robots.txt"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["requests>=2.31"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+consentcrawl = "consentcrawl.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["consentcrawl*"]
+namespaces = true
+
+[tool.setuptools.package-data]
+"*" = ["*.html", "*.txt", "*.xml", "*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
